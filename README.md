@@ -118,8 +118,6 @@ The Study Planner includes:
 - Progress Tracker
 - Responsive User Interface
 
-*(Add screenshots here if available.)*
-
 ---
 
 ## 👩‍💻 Developed By
